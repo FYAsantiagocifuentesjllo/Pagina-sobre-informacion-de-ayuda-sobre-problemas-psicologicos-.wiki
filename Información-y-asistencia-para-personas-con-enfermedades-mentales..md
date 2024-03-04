@@ -1,0 +1,3 @@
+Definición del proyecto: Nuestro proyecto se trata sobre poderle brindar asistencia e información sobre enfermedades mentales, lo que queremos demostrar es que  a las personas con este tipo de enfermedades se les puede dar asesoramiento, apoyo y poder comprenderlos.
+
+La finalidad de esta pagina es poder ayudar a las personas con enfermedades mentales a saber mas sobre sus enfermedades y algunos síntomas para poder identificar lo que tiene , también compartir lugares donde puede acudir para ser  atendidos o tratados tales como: hospitales , psicólogos , etc. 
