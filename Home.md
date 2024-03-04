@@ -1,4 +1,4 @@
-Welcome to the pagina-de-deportes wiki!
+Welcome to the Pagina sobre información de ayuda sobre enfermedades mentales. wiki!
 Integrantes/Rol: 
 * Jesús Angarita / Lider
 * Edgar Adrián Rodríguez / Documentador
