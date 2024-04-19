@@ -26,7 +26,7 @@ Aquí hay algunos recursos adicionales para obtener más información sobre las 
 
 Organización Mundial de la Salud (OMS): https://www.who.int/health-topics/mental-health
 
-Alianza Nacional de Enfermedades Mentales (NAMI): https://www.nami.org/Home
+Alianza Nacional de Enfermedades Mentales (NAMI):https://www.minsalud.gov.co/Regiones/Paginas/-Gobierno-presenta-Política-Nacional-de-Salud-Mental.aspx
 
 Instituto Nacional de Salud Mental (NIMH): https://www.ins.gov.co/Direcciones/Vigilancia/Paginas/SIVIGILA.aspx
 
