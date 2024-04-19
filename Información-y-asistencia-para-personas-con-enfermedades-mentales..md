@@ -28,6 +28,6 @@ Organización Mundial de la Salud (OMS): https://www.who.int/health-topics/menta
 
 Alianza Nacional de Enfermedades Mentales (NAMI): https://www.nami.org/Home
 
-Instituto Nacional de Salud Mental (NIMH): https://www.nimh.nih.gov/
+Instituto Nacional de Salud Mental (NIMH): https://www.ins.gov.co/Direcciones/Vigilancia/Paginas/SIVIGILA.aspx
 
 Si usted o alguien que conoce está luchando con una enfermedad mental, por favor busque ayuda. Hay muchos recursos disponibles para apoyar a las personas con enfermedades mentales y a sus familias. 
