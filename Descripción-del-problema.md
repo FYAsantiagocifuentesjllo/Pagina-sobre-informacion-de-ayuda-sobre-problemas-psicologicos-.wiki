@@ -3,3 +3,4 @@ Descripción del problema: Las enfermedades mentales (psicológicos) pueden lleg
 Estos problemas a nivel nacional pueden llegar a estar relacionados con la falta y acceso de atención medica, y estas enfermedades pueden llegar a complicar la salud de quienes la padecen.
 
 
+
